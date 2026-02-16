@@ -1,0 +1,15 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# User-specific files
+.vs/
+*.user
+*.suo
+*.cache
+
+# Test artifacts
+TestResults/
+
+# Logs
+*.log
